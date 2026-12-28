@@ -1,0 +1,10 @@
+steps:
+  # Step 1: Check Python version
+  - name: 'python:3.12'
+    entrypoint: 'python'
+    args: ['--version']
+
+  # Step 2: Run Python application
+  - name: 'python:3.12'
+    entrypoint: 'python'
+    args: ['app.py']
