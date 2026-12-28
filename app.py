@@ -4,5 +4,5 @@ def total_revenue(orders):
 
 
 if __name__ == "__main__":
-    orders = [{"id": 1, "amount": 100}, {"id": 2, "amount": 250}]
+    orders = [{"id": 1, "amount": "100"}, {"id": 2, "amount": 250}]
     print("Total revenue:", total_revenue(orders))
